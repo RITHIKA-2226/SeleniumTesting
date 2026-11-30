@@ -24,7 +24,6 @@ public class HandleWebEle {
 		}
 		System.out.println("Checkbox clicked:"+checkbox.isSelected());
 		
-
 		WebElement dropdown = driver.findElement(By.id("country"));
 
 		Select select = new Select(dropdown);
@@ -32,3 +31,4 @@ public class HandleWebEle {
 		select.selectByVisibleText("India");
 	}
 }
+
