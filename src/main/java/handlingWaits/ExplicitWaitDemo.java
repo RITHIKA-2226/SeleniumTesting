@@ -30,7 +30,8 @@ public class ExplicitWaitDemo {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		
 		 WebElement result = wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("finish")));
-		 System.out.println("Result:"+ result.getText());
+		 System.out.println("Result: "+ result.getText());
+		 
 		//close browser
 		driver.quit();
 		System.out.println("Browser closed successfully");
