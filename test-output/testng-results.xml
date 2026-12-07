@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-07T15:23:12 IST" name="GroupSuite" finished-at="2026-12-07T15:23:13 IST" duration-ms="53">
+    <groups>
+      <group name="smoke">
+        <method signature="GroupsPractice.loginTest()[pri:0, instance:testng.practice.configuration.GroupsPractice@1a482e36]" name="loginTest" class="testng.practice.configuration.GroupsPractice"/>
+        <method signature="GroupsPractice.searchTest()[pri:0, instance:testng.practice.configuration.GroupsPractice@1a482e36]" name="searchTest" class="testng.practice.configuration.GroupsPractice"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-12-07T15:23:12 IST" name="SmokeTests" finished-at="2026-12-07T15:23:13 IST" duration-ms="53">
+      <class name="testng.practice.configuration.GroupsPractice">
+        <test-method signature="loginTest()[pri:0, instance:testng.practice.configuration.GroupsPractice@1a482e36]" started-at="2026-12-07T15:23:13 IST" name="loginTest" finished-at="2026-12-07T15:23:13 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="searchTest()[pri:0, instance:testng.practice.configuration.GroupsPractice@1a482e36]" started-at="2026-12-07T15:23:13 IST" name="searchTest" finished-at="2026-12-07T15:23:13 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+      </class> <!-- testng.practice.configuration.GroupsPractice -->
+    </test> <!-- SmokeTests -->
+  </suite> <!-- GroupSuite -->
+</testng-results>

@@ -32,9 +32,10 @@
             
             <configuration>
     			<includes>
-        			<include>**/PriorityPractice.java</include>
+        			<suiteXmlFile>src/test/resources/testng.xml</suiteXmlFile>
     			</includes>
 			</configuration>
+			
 			
         </plugin>
     </plugins>
