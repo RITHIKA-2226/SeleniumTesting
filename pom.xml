@@ -35,6 +35,7 @@
         			<suiteXmlFile>src/test/resources/testng.xml</suiteXmlFile>
         			  <suiteXmlFile>src/test/resources/testng-parameters.xml</suiteXmlFile>
         			   <suiteXmlFile>src/test/resources/testng-parameters.xml</suiteXmlFile>
+        			   <suiteXmlFile>src/test/resources/testng-reporting.xml</suiteXmlFile>
     			</includes>
 			</configuration>
 			

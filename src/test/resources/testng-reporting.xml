@@ -1,0 +1,16 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ReportingSuite">
+
+    <listeners>
+        <listener class-name="testng.practice.reporting.CustomReportListener"/>
+    </listeners>
+
+    <test name="ReportingTest">
+        <classes>
+            <class name="testng.practice.reporting.ReportingTest"/>
+        </classes>
+    </test>
+
+</suite>
